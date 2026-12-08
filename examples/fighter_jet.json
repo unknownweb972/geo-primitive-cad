@@ -1,0 +1,17 @@
+{
+  "name": "fighter_jet",
+  "parts": [
+    {"shape": "cylinder", "radius": 4, "height": 70, "at": [0, 0, 0], "rotate": [0, 90, 0]},
+    {"shape": "cone", "radius1": 4, "radius2": 0, "height": 18, "at": [44, 0, 0], "rotate": [0, 90, 0]},
+    {"shape": "box", "width": 10, "depth": 50, "height": 2, "at": [0, 0, -1]},
+    {"shape": "box", "width": 8, "depth": 30, "height": 2, "at": [0, 15, -2], "rotate": [0, 0, -20]},
+    {"shape": "box", "width": 8, "depth": 30, "height": 2, "at": [0, -15, -2], "rotate": [0, 0, 20]},
+    {"shape": "box", "width": 6, "depth": 4, "height": 10, "at": [-30, 0, 5]},
+    {"shape": "box", "width": 14, "depth": 2, "height": 6, "at": [-32, 0, 0]},
+    {"shape": "cone", "radius1": 3, "radius2": 0, "height": 12, "at": [-40, 0, 6], "rotate": [0, -90, 0]},
+    {"shape": "cylinder", "radius": 3, "height": 12, "at": [-20, -8, -2], "rotate": [0, 90, 0]},
+    {"shape": "cylinder", "radius": 3, "height": 12, "at": [-20, 8, -2], "rotate": [0, 90, 0]},
+    {"shape": "box", "width": 4, "depth": 10, "height": 2, "at": [25, 12, -1]},
+    {"shape": "box", "width": 4, "depth": 10, "height": 2, "at": [25, -12, -1]}
+  ]
+}
