@@ -1,0 +1,25 @@
+{
+  "name": "robot_detailed",
+  "parts": [
+    {"shape": "box", "width": 16, "depth": 16, "height": 16, "at": [0, 0, 85]},
+    {"shape": "sphere", "radius": 3, "at": [-5, 8, 87]},
+    {"shape": "sphere", "radius": 3, "at": [5, 8, 87]},
+    {"shape": "box", "width": 4, "depth": 4, "height": 6, "at": [0, 10, 82]},
+    {"shape": "cylinder", "radius": 2, "height": 10, "at": [0, 0, 72]},
+    {"shape": "box", "width": 40, "depth": 24, "height": 40, "at": [0, 0, 47]},
+    {"shape": "box", "width": 30, "depth": 4, "height": 6, "at": [0, 13, 55]},
+    {"shape": "box", "width": 30, "depth": 4, "height": 6, "at": [0, 13, 42]},
+    {"shape": "sphere", "radius": 8, "at": [-25, 0, 60]},
+    {"shape": "sphere", "radius": 8, "at": [25, 0, 60]},
+    {"shape": "cylinder", "radius": 5, "height": 30, "at": [-30, 0, 45], "rotate": [0, 15, 0]},
+    {"shape": "cylinder", "radius": 5, "height": 30, "at": [30, 0, 45], "rotate": [0, -15, 0]},
+    {"shape": "sphere", "radius": 6, "at": [-35, 0, 30]},
+    {"shape": "sphere", "radius": 6, "at": [35, 0, 30]},
+    {"shape": "box", "width": 14, "depth": 14, "height": 4, "at": [-12, 0, 25]},
+    {"shape": "box", "width": 14, "depth": 14, "height": 4, "at": [12, 0, 25]},
+    {"shape": "cylinder", "radius": 5, "height": 24, "at": [-12, 0, 13]},
+    {"shape": "cylinder", "radius": 5, "height": 24, "at": [12, 0, 13]},
+    {"shape": "box", "width": 16, "depth": 22, "height": 4, "at": [-12, 0, 0]},
+    {"shape": "box", "width": 16, "depth": 22, "height": 4, "at": [12, 0, 0]}
+  ]
+}
