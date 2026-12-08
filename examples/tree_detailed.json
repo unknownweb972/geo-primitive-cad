@@ -1,0 +1,20 @@
+{
+  "name": "tree_detailed",
+  "parts": [
+    {"shape": "cylinder", "radius": 4, "height": 50, "at": [0, 0, 25]},
+    {"shape": "cylinder", "radius": 2, "height": 20, "at": [-8, 0, 40], "rotate": [0, 30, 0]},
+    {"shape": "cylinder", "radius": 2, "height": 20, "at": [8, 0, 40], "rotate": [0, -30, 0]},
+    {"shape": "cylinder", "radius": 2, "height": 18, "at": [0, -8, 40], "rotate": [30, 0, 0]},
+    {"shape": "cylinder", "radius": 2, "height": 18, "at": [0, 8, 40], "rotate": [-30, 0, 0]},
+    {"shape": "sphere", "radius": 22, "at": [0, 0, 60]},
+    {"shape": "sphere", "radius": 18, "at": [-15, 0, 65]},
+    {"shape": "sphere", "radius": 18, "at": [15, 0, 65]},
+    {"shape": "sphere", "radius": 16, "at": [0, 15, 68]},
+    {"shape": "sphere", "radius": 16, "at": [0, -15, 68]},
+    {"shape": "sphere", "radius": 14, "at": [-10, 10, 72]},
+    {"shape": "sphere", "radius": 14, "at": [10, -10, 72]},
+    {"shape": "sphere", "radius": 12, "at": [0, 0, 78]},
+    {"shape": "sphere", "radius": 10, "at": [-12, -5, 78]},
+    {"shape": "sphere", "radius": 10, "at": [12, 5, 78]}
+  ]
+}
