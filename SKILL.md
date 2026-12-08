@@ -37,6 +37,15 @@ Each part object has:
 - To make a hole, use `operation: "cut"`.
 - Return only JSON. No explanation, no markdown fences.
 
+## How to run
+
+After you write the JSON:
+
+1. Save it to a file named `model.json`
+2. Run: `python run.py model.json`
+3. The output will be `model.stl` and `model.svg`
+4. Give the `.stl` file to the user
+
 ## Building tips
 
 - Person: head = sphere, torso = cylinder, arms and legs = cylinders with `rotate`
