@@ -1,0 +1,20 @@
+{
+  "name": "flower_detailed",
+  "parts": [
+    {"shape": "cylinder", "radius": 1.5, "height": 60, "at": [0, 0, 30]},
+    {"shape": "cylinder", "radius": 1, "height": 15, "at": [-8, 0, 45], "rotate": [0, 30, 0]},
+    {"shape": "cylinder", "radius": 1, "height": 15, "at": [8, 0, 45], "rotate": [0, -30, 0]},
+    {"shape": "sphere", "radius": 3, "at": [-15, 0, 50]},
+    {"shape": "sphere", "radius": 3, "at": [15, 0, 50]},
+    {"shape": "sphere", "radius": 8, "at": [0, 0, 65]},
+    {"shape": "sphere", "radius": 6, "at": [10, 0, 62]},
+    {"shape": "sphere", "radius": 6, "at": [-10, 0, 62]},
+    {"shape": "sphere", "radius": 6, "at": [0, 10, 62]},
+    {"shape": "sphere", "radius": 6, "at": [0, -10, 62]},
+    {"shape": "sphere", "radius": 5, "at": [7, 7, 64]},
+    {"shape": "sphere", "radius": 5, "at": [-7, -7, 64]},
+    {"shape": "sphere", "radius": 5, "at": [7, -7, 64]},
+    {"shape": "sphere", "radius": 5, "at": [-7, 7, 64]},
+    {"shape": "sphere", "radius": 4, "at": [0, 0, 72]}
+  ]
+}
