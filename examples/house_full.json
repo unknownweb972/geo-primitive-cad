@@ -1,0 +1,16 @@
+{
+  "name": "house_full",
+  "parts": [
+    {"shape": "box", "width": 80, "depth": 60, "height": 40, "at": [0, 0, 20]},
+    {"shape": "box", "width": 86, "depth": 66, "height": 4, "at": [0, 0, 42]},
+    {"shape": "cone", "radius1": 55, "radius2": 0, "height": 30, "at": [0, 0, 58]},
+    {"shape": "box", "width": 12, "depth": 4, "height": 22, "at": [0, -30, 11]},
+    {"shape": "box", "width": 14, "depth": 4, "height": 2, "at": [0, -30, 23]},
+    {"shape": "box", "width": 14, "depth": 4, "height": 18, "at": [-25, -30, 9]},
+    {"shape": "box", "width": 14, "depth": 4, "height": 18, "at": [25, -30, 9]},
+    {"shape": "box", "width": 4, "depth": 12, "height": 12, "at": [-40, 0, 32]},
+    {"shape": "box", "width": 4, "depth": 12, "height": 12, "at": [40, 0, 32]},
+    {"shape": "cylinder", "radius": 3, "height": 20, "at": [30, 20, 52]},
+    {"shape": "box", "width": 10, "depth": 10, "height": 8, "at": [30, 20, 46]}
+  ]
+}
