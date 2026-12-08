@@ -1,0 +1,11 @@
+{
+  "name": "car",
+  "parts": [
+    {"shape": "box", "width": 40, "depth": 20, "height": 8, "at": [0, 0, 10]},
+    {"shape": "box", "width": 20, "depth": 18, "height": 8, "at": [-3, 0, 18]},
+    {"shape": "cylinder", "radius": 4, "height": 2, "at": [-12, -10, 4], "rotate": [90, 0, 0]},
+    {"shape": "cylinder", "radius": 4, "height": 2, "at": [12, -10, 4], "rotate": [90, 0, 0]},
+    {"shape": "cylinder", "radius": 4, "height": 2, "at": [-12, 10, 4], "rotate": [90, 0, 0]},
+    {"shape": "cylinder", "radius": 4, "height": 2, "at": [12, 10, 4], "rotate": [90, 0, 0]}
+  ]
+}
