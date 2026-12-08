@@ -1,0 +1,10 @@
+{
+  "name": "tree",
+  "parts": [
+    {"shape": "cylinder", "radius": 3, "height": 40, "at": [0, 0, 20]},
+    {"shape": "sphere", "radius": 20, "at": [0, 0, 50]},
+    {"shape": "sphere", "radius": 15, "at": [-10, 0, 60]},
+    {"shape": "sphere", "radius": 15, "at": [10, 0, 60]},
+    {"shape": "sphere", "radius": 12, "at": [0, 10, 65]}
+  ]
+}
