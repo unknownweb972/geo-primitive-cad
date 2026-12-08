@@ -1,0 +1,11 @@
+{
+  "name": "person",
+  "parts": [
+    {"shape": "sphere", "radius": 6, "at": [0, 0, 40]},
+    {"shape": "cylinder", "radius": 4, "height": 20, "at": [0, 0, 25]},
+    {"shape": "cylinder", "radius": 1.5, "height": 15, "at": [-5, 0, 15], "rotate": [0, 10, 0]},
+    {"shape": "cylinder", "radius": 1.5, "height": 15, "at": [5, 0, 15], "rotate": [0, -10, 0]},
+    {"shape": "cylinder", "radius": 1.5, "height": 15, "at": [-2, 0, 5]},
+    {"shape": "cylinder", "radius": 1.5, "height": 15, "at": [2, 0, 5]}
+  ]
+}
