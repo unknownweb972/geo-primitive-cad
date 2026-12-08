@@ -1,0 +1,22 @@
+{
+  "name": "person_detailed",
+  "parts": [
+    {"shape": "sphere", "radius": 9, "at": [0, 0, 70]},
+    {"shape": "sphere", "radius": 2, "at": [6, 6, 72]},
+    {"shape": "sphere", "radius": 2, "at": [-6, 6, 72]},
+    {"shape": "cylinder", "radius": 9, "height": 8, "at": [0, 0, 58]},
+    {"shape": "cylinder", "radius": 11, "height": 30, "at": [0, 0, 40]},
+    {"shape": "sphere", "radius": 6, "at": [-12, 0, 52]},
+    {"shape": "sphere", "radius": 6, "at": [12, 0, 52]},
+    {"shape": "cylinder", "radius": 3, "height": 20, "at": [-14, 0, 40], "rotate": [0, 20, 0]},
+    {"shape": "cylinder", "radius": 3, "height": 20, "at": [14, 0, 40], "rotate": [0, -20, 0]},
+    {"shape": "cylinder", "radius": 2.5, "height": 18, "at": [-16, 0, 25], "rotate": [0, 10, 0]},
+    {"shape": "cylinder", "radius": 2.5, "height": 18, "at": [16, 0, 25], "rotate": [0, -10, 0]},
+    {"shape": "sphere", "radius": 3, "at": [-17, 0, 14]},
+    {"shape": "sphere", "radius": 3, "at": [17, 0, 14]},
+    {"shape": "cylinder", "radius": 4, "height": 28, "at": [-5, 0, 14]},
+    {"shape": "cylinder", "radius": 4, "height": 28, "at": [5, 0, 14]},
+    {"shape": "sphere", "radius": 3, "at": [-5, 0, 0]},
+    {"shape": "sphere", "radius": 3, "at": [5, 0, 0]}
+  ]
+}
