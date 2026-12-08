@@ -1,0 +1,15 @@
+{
+  "name": "ship",
+  "parts": [
+    {"shape": "box", "width": 80, "depth": 24, "height": 10, "at": [0, 0, 10]},
+    {"shape": "cone", "radius1": 12, "radius2": 0, "height": 20, "at": [50, 0, 10], "rotate": [0, 90, 0]},
+    {"shape": "box", "width": 30, "depth": 20, "height": 14, "at": [-10, 0, 22]},
+    {"shape": "box", "width": 20, "depth": 16, "height": 10, "at": [-10, 0, 34]},
+    {"shape": "cylinder", "radius": 2, "height": 30, "at": [10, 0, 35]},
+    {"shape": "box", "width": 6, "depth": 2, "height": 4, "at": [10, 0, 52]},
+    {"shape": "cylinder", "radius": 1.5, "height": 24, "at": [-20, 0, 45]},
+    {"shape": "box", "width": 4, "depth": 2, "height": 4, "at": [-20, 0, 58]},
+    {"shape": "sphere", "radius": 3, "at": [45, 0, 18]},
+    {"shape": "box", "width": 4, "depth": 26, "height": 4, "at": [45, 0, 15]}
+  ]
+}
