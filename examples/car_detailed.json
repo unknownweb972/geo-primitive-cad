@@ -1,0 +1,19 @@
+{
+  "name": "car_detailed",
+  "parts": [
+    {"shape": "box", "width": 60, "depth": 26, "height": 10, "at": [0, 0, 12]},
+    {"shape": "box", "width": 34, "depth": 24, "height": 10, "at": [-4, 0, 22]},
+    {"shape": "box", "width": 30, "depth": 22, "height": 8, "at": [-4, 0, 26]},
+    {"shape": "box", "width": 4, "depth": 22, "height": 4, "at": [-20, 0, 27]},
+    {"shape": "box", "width": 4, "depth": 22, "height": 4, "at": [12, 0, 27]},
+    {"shape": "box", "width": 6, "depth": 28, "height": 4, "at": [28, 0, 11]},
+    {"shape": "box", "width": 6, "depth": 28, "height": 4, "at": [-28, 0, 11]},
+    {"shape": "cylinder", "radius": 6, "height": 4, "at": [-20, -14, 6], "rotate": [90, 0, 0]},
+    {"shape": "cylinder", "radius": 6, "height": 4, "at": [20, -14, 6], "rotate": [90, 0, 0]},
+    {"shape": "cylinder", "radius": 6, "height": 4, "at": [-20, 14, 6], "rotate": [90, 0, 0]},
+    {"shape": "cylinder", "radius": 6, "height": 4, "at": [20, 14, 6], "rotate": [90, 0, 0]},
+    {"shape": "box", "width": 2, "depth": 6, "height": 2, "at": [30, -6, 15]},
+    {"shape": "box", "width": 2, "depth": 6, "height": 2, "at": [30, 6, 15]},
+    {"shape": "box", "width": 8, "depth": 4, "height": 2, "at": [-30, 0, 14]}
+  ]
+      }
