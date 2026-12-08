@@ -18,7 +18,7 @@ from builder import build
 
 def run_spec(spec: dict, out_dir=Path("output")):
 
-    # Validation
+    # Step 1: Validate JSON
     try:
         errors = validate(spec)
 
@@ -26,7 +26,8 @@ def run_spec(spec: dict, out_dir=Path("output")):
         return {
             "ok": False,
             "stage": "validate",
-            "error": f"{type(e).__name__}: {e}"
+            "error": f"{type(e).__name__}: {e}",
+            "traceback": traceback.format_exc()
         }
 
     if errors:
@@ -36,7 +37,7 @@ def run_spec(spec: dict, out_dir=Path("output")):
             "errors": errors
         }
 
-    # Create output directory
+    # Step 2: Create output directory
     try:
         out_dir = Path(out_dir)
         out_dir.mkdir(parents=True, exist_ok=True)
@@ -48,7 +49,7 @@ def run_spec(spec: dict, out_dir=Path("output")):
             "error": f"{type(e).__name__}: {e}"
         }
 
-    # Build geometry
+    # Step 3: Build 3D geometry
     try:
         model = build(spec)
 
@@ -60,14 +61,14 @@ def run_spec(spec: dict, out_dir=Path("output")):
             "traceback": traceback.format_exc()
         }
 
-    # Prepare output files
+    # Step 4: Prepare filenames
     name = spec.get("name", "model")
 
     stl_path = out_dir / f"{name}.stl"
     step_path = out_dir / f"{name}.step"
     svg_path = out_dir / f"{name}.svg"
 
-    # Export
+    # Step 5: Export files
     try:
 
         cq.exporters.export(
@@ -80,9 +81,8 @@ def run_spec(spec: dict, out_dir=Path("output")):
             str(step_path)
         )
 
-        svg_content = model.toSvg(
-            projectionDir=(1, -1, 0.5)
-        )
+        # Compatible SVG export
+        svg_content = model.toSvg()
 
         svg_path.write_text(
             svg_content,
@@ -98,6 +98,7 @@ def run_spec(spec: dict, out_dir=Path("output")):
             "traceback": traceback.format_exc()
         }
 
+    # Step 6: Return success
     return {
         "ok": True,
         "name": name,
@@ -111,6 +112,7 @@ def run_spec(spec: dict, out_dir=Path("output")):
 
 def main():
 
+    # Check command-line arguments
     if len(sys.argv) < 2:
 
         print(json.dumps({
@@ -123,7 +125,7 @@ def main():
 
     input_path = Path(sys.argv[1])
 
-    # Load JSON
+    # Load JSON file
     try:
 
         spec = json.loads(
@@ -140,6 +142,7 @@ def main():
 
         sys.exit(1)
 
+    # Run model generation
     result = run_spec(spec)
 
     print(json.dumps(
@@ -148,10 +151,11 @@ def main():
         ensure_ascii=False
     ))
 
+    # Return failure code if something went wrong
     if not result["ok"]:
         sys.exit(1)
 
 
 if __name__ == "__main__":
     main()
-        
+    
